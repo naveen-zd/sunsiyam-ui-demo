@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sun Siyam — Payments Control — Ticketing Payments</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{brand:{DEFAULT:"#FE5100",dark:"#D94300",soft:"#FFF0E8"},gold:{DEFAULT:"#847749",dark:"#6B6039",light:"#EDE5CE",pale:"#FAF6EC"}},fontFamily:{serif:["Playfair Display","serif"],sans:["Inter","system-ui","sans-serif"]},boxShadow:{card:"0 4px 20px rgba(132,119,73,.09)",lift:"0 12px 30px rgba(254,81,0,.16)"}}}};</script>
+<style>::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#D8C99A;border-radius:99px}.submenu{max-height:0;overflow:hidden;transition:max-height .32s ease}.menu-group.open .submenu{max-height:340px}.menu-group .chev{transition:transform .25s}.menu-group.open .chev{transform:rotate(90deg)}.menu-group.open .parent-btn{background:#FFF7ED;color:#6B6039}</style>
+</head>
+<body class="font-sans bg-gold-pale text-[#2E2A20] antialiased">
+<div class="min-h-screen flex flex-col">
+<header class="h-[58px] shrink-0 bg-white border-b border-gold-light flex items-center justify-between px-4 sm:px-5 sticky top-0 z-30 shadow-[0_2px_14px_rgba(132,119,73,.07)]">
+  <a href="dashboard.html" class="flex items-center gap-3 min-w-0">
+    <img src="assets/sun-siyam-main-logo.webp" alt="Sun Siyam" class="h-11 w-auto object-contain">
+    <span class="hidden sm:block leading-tight border-l border-gold-light pl-3">
+      <span class="block font-serif font-bold text-[15px] text-gold-dark">Sun Finance</span>
+    </span>
+  </a>
+  <div class="flex items-center gap-3">
+  <span class="w-9 h-9 rounded-full bg-brand text-white grid place-items-center text-[13px] font-bold shadow-lift">MS</span>
+  <span class="hidden md:block leading-tight"><span class="block text-[13px] font-bold">Mohamed Shifan</span><span class="block text-[11px] text-[#8A7D63]">Central Ticketing Officer · Central Ticketing</span></span>
+  <a href="/" title="Sign out" class="w-9 h-9 grid place-items-center rounded-[9px] border border-gold-light bg-white text-gold-dark hover:bg-brand-soft hover:text-brand-dark transition text-lg leading-none">⏻</a></div>
+</header>
+<div class="flex flex-1 min-h-0">
+<aside class="hidden md:flex md:flex-col w-[240px] shrink-0 bg-white border-r border-gold-light overflow-y-auto">
+  <nav class="py-2 px-2 flex-1" id="sideMenu"><a href="dashboard.html" class="flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-semibold text-[#57493A] hover:bg-gold-pale font-bold mb-0.5"><span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">D</span>Dashboard</a>
+<div class="menu-group ">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">T</span>Ticketing
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="ticket-requests.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Ticket Requests</a>
+<a href="new-ticket-request.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">New Ticket Request</a>
+<a href="work-queue.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Central Work Queue <span class="ml-auto min-w-[18px] h-[18px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
+<a href="quotation-entry.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Quotation Entry</a>
+<a href="ticket-issuance.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticket Issuance</a>
+</div></div></div>
+<div class="menu-group ">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">F</span>Invoices & Finance
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="sales-invoices.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Sales Invoices</a>
+<a href="ancillary-transactions.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ancillary Charges</a>
+<a href="verification-queue.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Verification & Posting</a>
+<a href="credit-notes.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Credit Notes</a>
+</div></div></div>
+<div class="menu-group open">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">P</span>Payments
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="initiate-payment.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Initiate Payment</a>
+<a href="payments-control.html" class="flex items-center px-2 py-1.5 rounded-lg bg-brand-soft text-brand-dark font-semibold">Payments Control</a>
+<a href="approvals-inbox.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Approvals Inbox <span class="ml-auto min-w-[18px] h-[18px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
+<a href="payment-monitoring.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Payment Monitoring</a>
+</div></div></div>
+<div class="menu-group ">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">C</span>Cards & Float
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="float-statement.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Float Statement</a>
+<a href="ticketing-cards.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticketing Cards</a>
+</div></div></div>
+<div class="menu-group ">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">R</span>Reports
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="reports.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Statements & Reports</a>
+<a href="report-outstanding.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Outstanding</a>
+<a href="report-profitability.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Profitability</a>
+<a href="report-savings.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Savings Analysis</a>
+</div></div></div>
+<div class="menu-group ">
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">A</span>Admin & Audit
+            <span class="chev ml-auto text-gold text-base leading-none">›</span></button>
+          <div class="submenu"><div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+<a href="documents.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Documents</a>
+<a href="audit-trail.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Audit Trail</a>
+<a href="master-data.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Master Data</a>
+<a href="integration-status.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Integration Status</a>
+<a href="my-access.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Access</a>
+</div></div></div></nav>
+</aside>
+<main class="flex-1 min-w-0 overflow-y-auto px-4 py-4 sm:px-6 bg-[radial-gradient(800px_380px_at_85%_-5%,#FFF0E8_0%,transparent_55%),linear-gradient(180deg,#FFFCF6,#FAF6EC)]">
+  <div class="flex items-center justify-between gap-3 flex-wrap mb-3">
+    <p class="text-[12px] text-[#A3946F]"><span class="text-brand font-bold">Sun Finance</span> / Payments / Payments Control</p>
+    <div class="flex gap-2"></div></div>
+  <div><div class="flex flex-wrap gap-2.5 items-center bg-white border border-gold-light rounded-xl px-3 py-3 mb-3.5"><input class="flex-1 min-w-[200px] rounded-lg border border-[#E9DCC3] px-3 py-2.5 text-[13px]" placeholder="Search…"><select class="rounded-lg border border-[#E9DCC3] bg-white px-3 py-2.5 text-[13px]"><option>All Stages</option></select><select class="rounded-lg border border-[#E9DCC3] bg-white px-3 py-2.5 text-[13px]"><option>All Properties</option></select></div><div class="bg-white border border-gold-light rounded-2xl shadow-card overflow-x-auto"><table class="w-full min-w-[760px]"><thead><tr><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Payment Ref</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Source Document</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Property</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Payable To</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Amount (USD)</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Status</th><th class="text-left text-[11px] tracking-wider uppercase text-[#A3946F] bg-[#FBF7EC] px-3.5 py-3 whitespace-nowrap">Stage</th></tr></thead><tbody><tr class="hover:bg-[#FFFCF6]"><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><a href="payment-approval.html" class="text-brand font-bold hover:underline">PAY-2026-0412</a></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="font-semibold">SIN-2026-0868</span><span class="block text-[11.5px] text-[#8A7D63] font-normal">TR-2026-0135</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Siyam World</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Central Ticketing Company</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] text-right tabular-nums">1,055.75</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="inline-flex items-center gap-1.5 rounded-full bg-[#FFF4D6] text-[#9A6B00] px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap"><i class="w-1.5 h-1.5 rounded-full bg-current inline-block"></i>Pending Checking</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Checking</td></tr><tr class="hover:bg-[#FFFCF6]"><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><a href="payment-approval.html" class="text-brand font-bold hover:underline">PAY-2026-0407</a></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="font-semibold">PV-2026-0119</span><span class="block text-[11.5px] text-[#8A7D63] font-normal">TR-2026-0128</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Sun Siyam Olhuveli</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Voyages Maldives</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] text-right tabular-nums">85.00</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="inline-flex items-center gap-1.5 rounded-full bg-[#FFF4D6] text-[#9A6B00] px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap"><i class="w-1.5 h-1.5 rounded-full bg-current inline-block"></i>Pending Final Approval</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Final Approval</td></tr><tr class="hover:bg-[#FFFCF6]"><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><a href="payment-approval.html" class="text-brand font-bold hover:underline">PAY-2026-0401</a></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="font-semibold">SIN-2026-0844</span><span class="block text-[11.5px] text-[#8A7D63] font-normal">TR-2026-0122</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Sun Siyam Pasikudah</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Central Ticketing Company</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] text-right tabular-nums">912.30</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="inline-flex items-center gap-1.5 rounded-full bg-[#E6F6EF] text-[#12805C] px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap"><i class="w-1.5 h-1.5 rounded-full bg-current inline-block"></i>Approved</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Settlement</td></tr><tr class="hover:bg-[#FFFCF6]"><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><a href="payment-approval.html" class="text-brand font-bold hover:underline">PAY-2026-0409</a></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="font-semibold">SIN-2026-0859</span><span class="block text-[11.5px] text-[#8A7D63] font-normal">TR-2026-0131</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Sun Siyam Iru Veli</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Central Ticketing Company</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] text-right tabular-nums">684.94</td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] "><span class="inline-flex items-center gap-1.5 rounded-full bg-[#E6F6EF] text-[#12805C] px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap"><i class="w-1.5 h-1.5 rounded-full bg-current inline-block"></i>Completed / Cleared</span></td><td class="px-3.5 py-3 border-t border-[#F1EBD8] text-[13px] ">Settled</td></tr></tbody></table><div class="flex items-center justify-between px-4 py-3 text-xs text-[#8A7D63]"><span>Showing 1–4 of 4 records · Page 1 of 1</span><span class="flex gap-2"><button class="rounded-lg border border-gold-light bg-white px-3 py-1.5 font-semibold">‹ Prev</button><button class="rounded-lg border border-gold-light bg-white px-3 py-1.5 font-semibold">Next ›</button></span></div></div></div>
+</main></div></div>
+<script>document.querySelectorAll('#sideMenu .menu-group .parent-btn').forEach(function(b){b.addEventListener('click',function(){var g=b.closest('.menu-group');var o=g.classList.contains('open');document.querySelectorAll('#sideMenu .menu-group').forEach(function(x){x.classList.remove('open')});if(!o)g.classList.add('open');});});</script>
+</body></html>

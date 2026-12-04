@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sun Siyam — Sun Finance | Login</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { brand:{DEFAULT:'#FE5100', dark:'#D94300', soft:'#FFF0E8'}, gold:{DEFAULT:'#847749', dark:'#6B6039', light:'#F1EBD8', pale:'#FAF6EC'} },
+    fontFamily: { serif:['"Playfair Display"','serif'], sans:['Inter','system-ui','sans-serif'] },
+    boxShadow: { luxury:'0 24px 60px rgba(132,119,73,.22)', card:'0 10px 34px rgba(132,119,73,.13)' }
+  }}
+}
+</script>
+<style>
+  .resort-bg {
+    background-image: url('assets/login-resort.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+</style>
+</head>
+<body class="font-sans text-[#2E2A20] antialiased">
+
+<main class="relative min-h-screen resort-bg flex flex-col">
+  <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-black/35 to-black/65"></div>
+
+  <!-- Top brand -->
+  <header class="relative z-10 flex items-center gap-3 p-5 sm:p-7">
+    <div class="bg-white/95 rounded-xl px-2.5 py-1.5 shadow-luxury">
+      <img src="assets/sun-siyam-main-logo.webp" alt="Sun Siyam" class="w-[72px] h-auto object-contain">
+    </div>
+    <div class="text-white drop-shadow">
+      <p class="font-serif text-lg leading-none tracking-wide">SUN SIYAM</p>
+      <p class="text-[9px] tracking-[0.28em] font-semibold mt-1 text-white/90">RESORTS · MALDIVES</p>
+    </div>
+  </header>
+
+  <!-- Content: left copy + right login -->
+  <section class="relative z-10 flex-1 grid lg:grid-cols-[1fr_auto] items-end lg:items-center gap-8 px-5 py-8 sm:px-8 lg:px-12 xl:px-16">
+
+    <!-- Left · resort copy -->
+    <div class="text-white order-2 lg:order-1 pb-2 lg:pb-0">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="h-px w-10 bg-brand"></span>
+        <span class="text-[11px] tracking-[0.28em] font-bold text-orange-100">SUN FINANCE</span>
+      </div>
+      <h1 class="font-serif text-3xl sm:text-4xl xl:text-5xl leading-[1.08] max-w-xl drop-shadow">The Home of Maldivian Spirit.</h1>
+      <p class="mt-3 max-w-md text-white/85 text-sm sm:text-[15px] leading-relaxed">Bringing people, processes, and financial operations together through a unified digital experience.</p>
+      <p class="mt-6 text-[10px] tracking-[0.2em] text-white/60 font-semibold">SIYAM WORLD · IRU FUSHI · OLHUVELI · IRU VELI · PASIKUDAH</p>
+    </div>
+
+    <!-- Right · login panel -->
+    <div class="w-full max-w-[400px] mx-auto lg:mx-0 order-1 lg:order-2 lg:-translate-y-8 xl:-translate-y-12">
+      <div class="bg-white/95 backdrop-blur-sm rounded-[22px] shadow-luxury border border-white/40 p-6 sm:p-7 text-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand via-[#FF8A50] to-gold"></div>
+
+        <img src="assets/sun-siyam-main-logo.webp" alt="Sun Siyam" class="w-[112px] max-w-full h-auto mx-auto object-contain">
+        <p class="text-[10px] tracking-[0.3em] font-bold text-gold mt-1.5">SUN FINANCE</p>
+
+        <div class="flex items-center gap-3 my-4"><span class="h-px flex-1 bg-gold-light"></span><span class="w-2 h-2 rotate-45 bg-brand inline-block"></span><span class="h-px flex-1 bg-gold-light"></span></div>
+
+        <h3 class="text-lg font-bold text-[#2E2A20]">Welcome back</h3>
+        <p class="text-sm text-[#7A6F57] leading-relaxed mt-1.5">Sign in with your Microsoft account to continue.</p>
+
+        <a href="dashboard.html" class="mt-5 flex items-center justify-center gap-3 w-full rounded-xl border-2 border-[#E9DCC3] bg-white px-5 py-3 font-semibold text-[#3B3325] hover:border-brand hover:shadow-card hover:-translate-y-px transition">
+          <span class="grid grid-cols-2 gap-[2px] w-[18px] h-[18px] shrink-0"><i class="bg-[#F25022] block"></i><i class="bg-[#7FBA00] block"></i><i class="bg-[#00A4EF] block"></i><i class="bg-[#FFB900] block"></i></span>
+          Sign in with Microsoft
+        </a>
+
+        <p class="text-xs leading-5 text-[#8A7D63] mt-4">Need access?
+          <a href="#" class="text-brand font-semibold hover:underline">Contact IT Support</a>
+        </p>
+      </div>
+
+      <p class="text-center text-[11px] tracking-[0.18em] font-semibold text-white/80 mt-4 drop-shadow">SUN SIYAM GROUP · FINANCE ECOSYSTEM</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
