@@ -27,14 +27,15 @@ tailwind.config = { theme:{ extend:{
 
 <div class="min-h-screen flex flex-col">
 
-  <!-- ===== HEADER · logged-in user only (logo is in the side-menu brand block) ===== -->
-  <header class="h-[64px] shrink-0 bg-white border-b border-gold-light flex items-center justify-between px-4 sm:px-5 sticky top-0 z-30 shadow-[0_2px_14px_rgba(132,119,73,.07)]">
-    <div class="leading-tight">
-      <p class="font-serif font-bold text-[17px] text-gold-dark">Sun Finance</p>
-      <p class="text-[9.5px] tracking-[0.26em] font-bold text-[#A3946F]">PHASE-1 · TICKETING MODULE</p>
-    </div>
+  <!-- ===== HEADER · logo (left) + logged-in user ===== -->
+  <header class="h-[58px] shrink-0 bg-white border-b border-gold-light flex items-center justify-between px-4 sm:px-5 sticky top-0 z-30 shadow-[0_2px_14px_rgba(132,119,73,.07)]">
+    <a href="dashboard.html" class="flex items-center gap-3 min-w-0">
+      <img src="assets/sun-siyam-main-logo.webp" alt="Sun Siyam" class="h-11 w-auto object-contain">
+      <span class="hidden sm:block leading-tight border-l border-gold-light pl-3">
+        <span class="block font-serif font-bold text-[15px] text-gold-dark">Sun Finance</span>
+      </span>
+    </a>
     <div class="flex items-center gap-3">
-      <span class="hidden sm:inline-flex rounded-full bg-brand-soft text-brand-dark border border-orange-200 px-3 py-1 text-[11px] font-bold">QA</span>
       <span class="w-9 h-9 rounded-full bg-brand text-white grid place-items-center text-[13px] font-bold shadow-lift">MS</span>
       <span class="hidden md:block leading-tight">
         <span class="block text-[13px] font-bold text-[#2E2A20]">Mohamed Shifan</span>
@@ -46,123 +47,111 @@ tailwind.config = { theme:{ extend:{
 
   <div class="flex flex-1 min-h-0">
 
-    <!-- ===== SIDE MENU · Menu / Sub-Menu ===== -->
-    <aside class="hidden md:flex md:flex-col w-[264px] shrink-0 bg-white border-r border-gold-light overflow-y-auto">
+    <!-- ===== SIDE MENU · Menu / Sub-Menu (no logo — more items visible) ===== -->
+    <aside class="hidden md:flex md:flex-col w-[240px] shrink-0 bg-white border-r border-gold-light overflow-y-auto">
+      <nav class="py-2 px-2 flex-1" id="sideMenu">
 
-      <!-- Brand · 2nd Sun Siyam logo (attached) -->
-      <div class="pt-5 pb-4 px-5 text-center border-b border-gold-light bg-[linear-gradient(180deg,#FFFCF6,#FAF6EC)]">
-        <img src="assets/sun-siyam-main-logo.webp" alt="Sun Siyam" class="w-[172px] max-w-full h-auto mx-auto object-contain">
-        <p class="text-[9px] tracking-[0.3em] font-bold text-gold mt-1">SUN FINANCE · PHASE-1</p>
-      </div>
-
-      <nav class="py-3 px-2.5 flex-1" id="sideMenu">
-
-        <!-- Single menu -->
-        <a href="dashboard.html" class="flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-semibold bg-brand text-white shadow-lift mb-1">
-          <span class="w-6 h-6 rounded-md bg-white/20 grid place-items-center text-[11px] font-extrabold">D</span>Dashboard
+        <a href="dashboard.html" class="flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-semibold bg-brand text-white shadow-lift mb-0.5">
+          <span class="w-5 h-5 rounded-md bg-white/20 grid place-items-center text-[10px] font-extrabold">D</span>Dashboard
         </a>
 
-        <!-- Menu group template: parent + submenu -->
         <div class="menu-group open">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[11px] font-extrabold">T</span>Ticketing
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">T</span>Ticketing
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="ticket-requests.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Ticket Requests</a>
-              <a href="new-ticket-request.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">New Ticket Request</a>
-              <a href="work-queue.html" class="flex items-center px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Central Work Queue <span class="ml-auto min-w-[19px] h-[19px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
-              <a href="quotation-entry.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Quotation Entry</a>
-              <a href="ticket-issuance.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticket Issuance</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="ticket-requests.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Ticket Requests</a>
+              <a href="new-ticket-request.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">New Ticket Request</a>
+              <a href="work-queue.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Central Work Queue <span class="ml-auto min-w-[18px] h-[18px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
+              <a href="quotation-entry.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Quotation Entry</a>
+              <a href="ticket-issuance.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticket Issuance</a>
             </div>
           </div>
         </div>
 
         <div class="menu-group">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[11px] font-extrabold">F</span>Invoices &amp; Finance
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">F</span>Invoices &amp; Finance
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="sales-invoices.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Sales Invoices</a>
-              <a href="ancillary-transactions.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ancillary Charges</a>
-              <a href="verification-queue.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Verification &amp; Posting</a>
-              <a href="credit-notes.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Credit Notes</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="sales-invoices.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Sales Invoices</a>
+              <a href="ancillary-transactions.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ancillary Charges</a>
+              <a href="verification-queue.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Verification &amp; Posting</a>
+              <a href="credit-notes.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Credit Notes</a>
             </div>
           </div>
         </div>
 
         <div class="menu-group">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[11px] font-extrabold">P</span>Payments
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">P</span>Payments
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="initiate-payment.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Initiate Payment</a>
-              <a href="payments-control.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Payments Control</a>
-              <a href="approvals-inbox.html" class="flex items-center px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Approvals Inbox <span class="ml-auto min-w-[19px] h-[19px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
-              <a href="payment-monitoring.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Payment Monitoring</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="initiate-payment.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Initiate Payment</a>
+              <a href="payments-control.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Payments Control</a>
+              <a href="approvals-inbox.html" class="flex items-center px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Approvals Inbox <span class="ml-auto min-w-[18px] h-[18px] px-1 rounded-full bg-brand text-white text-[10px] font-bold grid place-items-center">1</span></a>
+              <a href="payment-monitoring.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Payment Monitoring</a>
             </div>
           </div>
         </div>
 
         <div class="menu-group">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[11px] font-extrabold">C</span>Cards &amp; Float
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">C</span>Cards &amp; Float
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="float-statement.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Float Statement</a>
-              <a href="ticketing-cards.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticketing Cards</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="float-statement.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Float Statement</a>
+              <a href="ticketing-cards.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Ticketing Cards</a>
             </div>
           </div>
         </div>
 
         <div class="menu-group">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[11px] font-extrabold">R</span>Reports
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-brand-soft text-brand-dark grid place-items-center text-[10px] font-extrabold">R</span>Reports
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="reports.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Statements &amp; Reports</a>
-              <a href="report-outstanding.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Outstanding</a>
-              <a href="report-profitability.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Profitability</a>
-              <a href="report-savings.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Savings Analysis</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="reports.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Statements &amp; Reports</a>
+              <a href="report-outstanding.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Outstanding</a>
+              <a href="report-profitability.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Profitability</a>
+              <a href="report-savings.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Savings Analysis</a>
             </div>
           </div>
         </div>
 
         <div class="menu-group">
-          <button type="button" class="parent-btn w-full flex items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-[13.5px] font-bold text-[#57493A] hover:bg-gold-pale transition">
-            <span class="w-6 h-6 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[11px] font-extrabold">A</span>Admin &amp; Audit
+          <button type="button" class="parent-btn w-full flex items-center gap-2 rounded-[8px] px-2.5 py-2 text-[13px] font-bold text-[#57493A] hover:bg-gold-pale transition">
+            <span class="w-5 h-5 rounded-md bg-gold-light text-gold-dark grid place-items-center text-[10px] font-extrabold">A</span>Admin &amp; Audit
             <span class="chev ml-auto text-gold text-base leading-none">›</span>
           </button>
           <div class="submenu">
-            <div class="ml-[22px] pl-3 border-l-2 border-gold-light py-1 space-y-0.5 text-[13px] text-[#57493A]">
-              <a href="documents.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Documents</a>
-              <a href="audit-trail.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Audit Trail</a>
-              <a href="master-data.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Master Data</a>
-              <a href="integration-status.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">Integration Status</a>
-              <a href="my-access.html" class="block px-2.5 py-[7px] rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Access</a>
+            <div class="ml-[18px] pl-2.5 border-l-2 border-gold-light py-0.5 space-y-0.5 text-[12.5px] text-[#57493A]">
+              <a href="documents.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Documents</a>
+              <a href="audit-trail.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Audit Trail</a>
+              <a href="master-data.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Master Data</a>
+              <a href="integration-status.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">Integration Status</a>
+              <a href="my-access.html" class="block px-2 py-1.5 rounded-lg hover:bg-brand-soft hover:text-brand-dark">My Access</a>
             </div>
           </div>
         </div>
       </nav>
-
     </aside>
 
-    <!-- ===== MAIN · content same as PNG mock UI-01 ===== -->
-    <main class="flex-1 min-w-0 overflow-y-auto px-5 py-6 sm:px-7 bg-[radial-gradient(800px_380px_at_85%_-5%,#FFF0E8_0%,transparent_55%),linear-gradient(180deg,#FFFCF6,#FAF6EC)]">
-      <p class="text-[11.5px] text-[#A3946F]"><span class="text-brand font-bold">Sun Finance</span> / Dashboard</p>
-      <h1 class="font-serif text-[26px] sm:text-[28px] font-bold text-gold-dark mt-1">Dashboard — Mohamed Shifan</h1>
-      <p class="text-[13px] text-[#8A7D63] mt-1 max-w-3xl leading-relaxed">Your pending ticketing tasks and summaries — everything that needs your attention, in one place.</p>
+    <!-- ===== MAIN · breadcrumb only + content ===== -->
+    <main class="flex-1 min-w-0 overflow-y-auto px-4 py-4 sm:px-6 bg-[radial-gradient(800px_380px_at_85%_-5%,#FFF0E8_0%,transparent_55%),linear-gradient(180deg,#FFFCF6,#FAF6EC)]">
+      <p class="text-[12px] text-[#A3946F] mb-3"><span class="text-brand font-bold">Sun Finance</span> / Dashboard</p>
 
-      <section class="grid grid-cols-2 xl:grid-cols-4 gap-3.5 mt-5">
+      <section class="grid grid-cols-2 xl:grid-cols-4 gap-3.5">
         <article class="bg-white border border-gold-light rounded-2xl p-4 shadow-card hover:border-orange-300 hover:-translate-y-px transition cursor-pointer">
           <p class="text-xs font-semibold text-[#8A7D63]">New Submitted Requests</p><p class="text-[26px] font-extrabold mt-1">1</p><p class="text-[11.5px] text-brand font-semibold mt-0.5">TR-2026-0139 · Olhuveli →</p>
         </article>
@@ -216,7 +205,6 @@ tailwind.config = { theme:{ extend:{
         </div>
       </section>
 
-      <p class="text-[11px] text-[#B3A276] mt-6">Sun Siyam Group · Sun Finance · Ticketing</p>
     </main>
   </div>
 </div>
